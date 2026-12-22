@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://openreview.net/forum?id=xGJ6uaLtDn">
+    <img src="https://img.shields.io/badge/ICLR%202027-Accepted-15803d?style=for-the-badge" alt="Accepted at ICLR 2027" />
+  </a>
+</p>
+
 <div align="center">
 
 <img src="assets/banner.png" alt="SimpleMemVLA" width="100%"/>
